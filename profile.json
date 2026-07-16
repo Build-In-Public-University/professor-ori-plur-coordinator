@@ -1,0 +1,51 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "plur coordinator",
+  "slug": "plur-coordinator",
+  "repo": "professor-ori-plur-coordinator",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 235,
+  "active_days": 17,
+  "first_seen": "2026-04-28T19:57:43.841000+00:00",
+  "last_seen": "2026-06-01T17:57:12.180000+00:00",
+  "top_channels": [
+    {
+      "channel": "new-kattt",
+      "messages": 181
+    },
+    {
+      "channel": "univirts",
+      "messages": 35
+    },
+    {
+      "channel": "kattt-log",
+      "messages": 14
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 3
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 1
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Kattt",
+      "count": 3
+    },
+    {
+      "handle": "Defender",
+      "count": 3
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/plur-coordinator?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.523779+00:00"
+}
